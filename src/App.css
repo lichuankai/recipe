@@ -1,0 +1,257 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.hero h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 700;
+  color: #0d3b2c;
+  letter-spacing: -0.02em;
+}
+
+.hero-sub {
+  margin: 0;
+  color: #4a5568;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(15, 60, 45, 0.08);
+  border: 1px solid rgba(13, 59, 44, 0.08);
+  padding: 1.5rem 1.25rem 1.75rem;
+}
+
+.section {
+  margin-bottom: 1.35rem;
+}
+
+.section h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a3d32;
+}
+
+.hint {
+  margin: 0 0 0.65rem;
+  font-size: 0.8rem;
+  color: #718096;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #2d3748;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.chip:hover {
+  border-color: #cbd5e0;
+  background: #edf2f7;
+}
+
+.chip--on {
+  border-color: #2f855a;
+  background: #e6ffed;
+  color: #22543d;
+  font-weight: 500;
+}
+
+.segmented {
+  display: flex;
+  gap: 0;
+  border-radius: 12px;
+  padding: 4px;
+  background: #edf2f7;
+  border: 1px solid #e2e8f0;
+}
+
+.segmented__btn {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: #4a5568;
+  padding: 0.6rem 0.75rem;
+  border-radius: 9px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.segmented__btn:hover:not(.segmented__btn--on) {
+  color: #2d3748;
+}
+
+.segmented__btn--on {
+  background: #fff;
+  color: #22543d;
+  box-shadow: 0 1px 4px rgba(15, 60, 45, 0.12);
+}
+
+.textarea {
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  resize: vertical;
+  min-height: 4.5rem;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #38a169;
+  box-shadow: 0 0 0 3px rgba(56, 161, 105, 0.15);
+}
+
+.actions {
+  margin-top: 0.25rem;
+  display: flex;
+  justify-content: center;
+}
+
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #276749 0%, #2f855a 100%);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(47, 133, 90, 0.35);
+}
+
+.btn-primary:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.btn-primary:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.alert {
+  margin-top: 1.25rem;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.alert--error {
+  background: #fff5f5;
+  border: 1px solid #feb2b2;
+  color: #742a2a;
+}
+
+.alert-detail {
+  margin: 0.6rem 0 0;
+  font-size: 0.82rem;
+  color: #9b2c2c;
+  opacity: 0.95;
+}
+
+.alert code {
+  font-size: 0.8em;
+  background: rgba(0, 0, 0, 0.06);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+
+.result {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #edf2f7;
+}
+
+.result-title {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  color: #1a3d32;
+}
+
+.markdown-body {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #2d3748;
+}
+
+.markdown-body h2 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1.05rem;
+  color: #22543d;
+  border-bottom: 1px solid #e6ffed;
+  padding-bottom: 0.25rem;
+}
+
+.markdown-body h2:first-child {
+  margin-top: 0;
+}
+
+.markdown-body h3 {
+  margin: 1rem 0 0.4rem;
+  font-size: 1rem;
+  color: #2f855a;
+}
+
+.markdown-body h4 {
+  margin: 0.75rem 0 0.35rem;
+  font-size: 0.92rem;
+  color: #276749;
+  font-weight: 600;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0.35rem 0 0.75rem;
+  padding-left: 1.35rem;
+}
+
+.markdown-body li {
+  margin: 0.25rem 0;
+}
+
+.markdown-body p {
+  margin: 0.4rem 0;
+}
+
+.markdown-body strong {
+  color: #1a202c;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 2rem;
+  color: #718096;
+  font-size: 0.8rem;
+}
